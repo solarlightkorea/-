@@ -639,9 +639,9 @@
       "name": "기업마당",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
       "status": "partial",
-      "found": 0,
+      "found": 20,
       "verified": 0,
-      "note": "목록 1페이지 15개 게시물은 2026-08 자료로 최신성 미확인; 12월 상세 1건 접근 실패"
+      "note": "공식 목록 검색 색인 2개 페이지 범위, 중복 제외 20개 제목 확인; 상세 및 나머지 페이지 미조사. 표시 전체 1089~1090건은 개별 검증 건수 아님."
     },
     {
       "name": "한국로봇산업진흥원",
@@ -670,6 +670,126 @@
       "agency": "한국에너지기술평가원",
       "source": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024937",
       "note": "2026-12-18 이전 조사 후보; 이번 상세 접근 실패. 접수기간·지원금·자격·첨부 재검증 필요."
+    },
+    {
+      "title": "2027년 1차 수성 알파시티 기업 전용 저궤도 위성 통신망 서비스 지원 대상 기업 모집 공고",
+      "agency": "대구테크노파크",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-16~2027-01-12; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2027년 WHX(World Health Expo) Dubai 부스 참여 기업 모집 공고",
+      "agency": "범부처통합헬스케어협회",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-14~12-28; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[전북] 장수군 2027년 농가 맞춤형 농기계 지원사업 공고",
+      "agency": "농업기술센터",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-16~2027-01-15; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2026년 CCUS 설비ㆍ기자재 상용화 지원 수혜기업 1차년도 모집 공고",
+      "agency": "경남테크노파크",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-16~2027-01-10; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[충북] 2027년 이차전지 기술시장 경쟁력강화 지원 사업 Inter Battery 참가기업 모집 공고",
+      "agency": "충북테크노파크",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-21~2027-01-06; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[충남] 천안시 2027년 바로셀로나 MWC 참여기업 모집 공고(글로벌 액셀러레이팅 지원사업)",
+      "agency": "천안과학산업진흥원",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-15~12-23; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[경남] 통영시 2027년 보스턴 국제수산박람회 참가업체 모집 공고",
+      "agency": "통영시",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-14~12-18; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[전남광주] 진도군 2027년 청정 농수산물 TV홈쇼핑 방송 판매 지원사업 신청 모집 공고",
+      "agency": "진도군",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-14~12-21; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[전남광주] 곡성군 2027년 공동영농 확산지원 사업자 모집 공고",
+      "agency": "곡성군",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-15~2027-01-08; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[세종] 2027년 (예비)마을기업 모집 공고",
+      "agency": "세종특별자치시",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-21~12-28; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[전북] 2027년 마을기업 지정 모집 공고",
+      "agency": "전북특별자치도",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-15~2027-01-05; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2027년 우수조달공동상표 물품 지정계획 공고",
+      "agency": "조달청",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2027-01-04~09-17; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 수정 공고(FOODEX JAPAN 2027 & 팝업스토어)",
+      "agency": "진주바이오산업진흥원",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-15~12-27; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2027년 기업훈련 탄력운영제 참여기업 모집 공고",
+      "agency": "한국산업인력공단",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 예산 소진시까지; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2027년 H-E-B Central Market 유통망 입점 지원 사업 공고",
+      "agency": "한국농수산식품유통공사",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-15~12-30; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2026년 스타트업 법률 및 규제애로 해소 유공 포상 후보자 모집 공고",
+      "agency": "창업진흥원",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-16~12-31; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2027년 스마트팜 컨소시엄 해외 수주지원사업 참가기업 모집 공고",
+      "agency": "대한무역투자진흥공사",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-14~2027-02-05; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2026년 바이오헬스 글로벌 수출부대비용 지원 신청 공고(지원 확대)",
+      "agency": "한국보건산업진흥원",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 예산 소진시까지; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "[대구] 달서구 2026년 안심식당 신규업소 모집 공고",
+      "agency": "달서구",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-14~12-24; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
+    },
+    {
+      "title": "2027년 일본 도쿄 반려동물용품 전시회 (INTERPETS) 한국관 참가기업 모집 공고",
+      "agency": "대한무역투자진흥공사",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "note": "2026-12-18 공식 목록 검색 색인 확인. 접수기간 표시 2026-12-16~12-31; 목록 URL이며 상세·금액·자격·신청처·첨부 미검증."
     }
   ]
 }
