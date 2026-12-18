@@ -1,55 +1,667 @@
 {
-    "schema": "solarlight.notice-update.v1",
-    "surveyedAt": "2026-12-17T15:30:00+09:00",
-    "notices": [
+  "schema": "solarlight.notice-update.v1",
+  "surveyedAt": "2026-12-18T11:07:00+09:00",
+  "notices": [
+    {
+      "id": "v28-process",
+      "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
+      "agency": "한국생산기술연구원",
+      "issuer": "중소벤처기업부",
+      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359",
+      "identifier": "중소벤처기업부 제2026-677호",
+      "type": "사업화",
+      "region": "전국",
+      "publishedDate": "2026-12-14",
+      "startDate": "2026-12-14",
+      "deadline": "2027-01-21",
+      "deadlineKind": "date",
+      "amount": "과제당 최대 9,500만원 (총사업비 50% 이내)",
+      "target": "국내 제조기업 및 공급기업 컨소시엄",
+      "description": "중소 제조기업 생산설비 디지털화, 제조데이터 확보를 위한 자동화 설비 신설·고도화(H/W) 지원.",
+      "elig": "국내 중소 제조기업과 공정효율화·자동화 솔루션 공급기업 컨소시엄.",
+      "applicationMethod": "온라인 접수: 스마트공장 사업관리시스템",
+      "applicationUrl": "https://www.smart-factory.kr/",
+      "contact": "국가뿌리산업진흥센터 02-2183-1624, 1625",
+      "attachments": [
         {
-            "id": "v28-process",
-            "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
-            "agency": "한국생산기술연구원",
-            "issuer": "중소벤처기업부",
-            "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359",
-            "identifier": "중소벤처기업부 제2026-677호",
-            "type": "사업화",
-            "region": "전국",
-            "publishedDate": "2026-12-14",
-            "startDate": "2026-12-14",
-            "deadline": "2027-01-21",
-            "deadlineKind": "date",
-            "amount": "과제당 최대 9,500만원 (총사업비 50% 이내)",
-            "target": "국내 제조기업 및 공급기업 컨소시엄",
-            "description": "중소 제조기업 생산설비 디지털화, 제조데이터 확보를 위한 자동화 설비 신설·고도화(H/W) 지원.",
-            "elig": "국내 중소 제조기업과 공정효율화·자동화 솔루션 공급기업 컨소시엄.",
-            "applicationMethod": "온라인 접수: 스마트공장 사업관리시스템",
-            "applicationUrl": "https://www.smart-factory.kr/",
-            "contact": "국가뿌리산업진흥센터 02-2183-1624, 1625",
-            "attachments": [
-                {
-                    "name": "공정자동화 구축 지원사업 수정 공고.hwpx",
-                    "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073326&cbIdx=310&streFileNm=23905654-faff-4ada-ad23-ac6d1c2573aa.hwpx"
-                },
-                {
-                    "name": "공정자동화 구축 지원사업 수정 공고.pdf",
-                    "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073326&cbIdx=310&streFileNm=c975c42d-c66d-4e53-a7a2-7558b8897edd.pdf"
-                }
-            ],
-            "expectedAttachments": 2,
-            "evidenceLinks": [
-                {
-                    "name": "기업마당 공식 상세",
-                    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359"
-                },
-                {
-                    "name": "중소벤처기업부 공식 공고",
-                    "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073326&cbIdx=310"
-                }
-            ],
-            "metadataVerified": true,
-            "snapshotVerified": true,
-            "metadataCheckedAt": "2026-12-17",
-            "verification": "verified",
-            "attachmentVerification": "공식 개별 주소 확인; 원본 수신 미검증"
+          "name": "공정자동화 구축 지원사업 수정 공고.hwpx",
+          "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073326&cbIdx=310&streFileNm=23905654-faff-4ada-ad23-ac6d1c2573aa.hwpx"
+        },
+        {
+          "name": "공정자동화 구축 지원사업 수정 공고.pdf",
+          "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073326&cbIdx=310&streFileNm=c975c42d-c66d-4e53-a7a2-7558b8897edd.pdf"
         }
-    ],
-    "coverage": [],
-    "candidates": []
+      ],
+      "expectedAttachments": 2,
+      "evidenceLinks": [
+        {
+          "name": "기업마당 공식 상세",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359"
+        },
+        {
+          "name": "중소벤처기업부 공식 공고",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073326&cbIdx=310"
+        }
+      ],
+      "metadataVerified": true,
+      "snapshotVerified": true,
+      "metadataCheckedAt": "2026-12-17",
+      "verification": "verified",
+      "attachmentVerification": "공식 개별 주소 확인; 원본 수신 미검증"
+    }
+  ],
+  "coverage": [
+    {
+      "name": "경일대학교(앵커사업단)",
+      "url": "https://anchor.kiu.ac.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구가톨릭대학교",
+      "url": "https://iacf.cu.ac.kr/pages/board/list.php?board_sid=1&category_code1=&menu_code=211",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구대학교",
+      "url": "https://iacf.daegu.ac.kr/jTCstasZhsBg/20230055",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "영남대학교",
+      "url": "https://rnd.yu.ac.kr/rnd/community/contest-for-assignments.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "경북대학교",
+      "url": "https://www.dganchor.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "계명대학교",
+      "url": "https://sanhak.kmu.ac.kr/company/contents.do?a_num=21585441",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구과학대학교",
+      "url": "https://www.tsu.ac.kr/tboard/t_notice/46?%3Bpage=3&%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3Bpage=88&%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3Bpage=14&%3B%3B%3B%3B%3B%3Bpage=18&page=2",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "하나로지원센터",
+      "url": "http://www.hittp.org/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구테크노파크",
+      "url": "https://www.ttp.org/dgtp.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구창조경제혁신센터",
+      "url": "https://startup.daegu.go.kr/index.do?menu_id=00002552",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구기계부품연구원",
+      "url": "http://www.dmi.re.kr/main.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구과학기술정보서비스",
+      "url": "http://www.dtis.re.kr/home/post/ntisPostList.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "지역지식재산센터",
+      "url": "https://pms.ripc.org/pms/biz/applicant/notice/list.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "경북테크노파크",
+      "url": "https://www.gbtp.or.kr/user/board.do?bbsId=BBSMSTR_000000000021&searchTerm=ing",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "경상북도 경제진흥원",
+      "url": "https://www.gepa.kr/?page_id=36",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "울산테크노파크",
+      "url": "https://www.utp.or.kr/include/contents.php?mnuno=M0000018&menu_group=1&sno=0102",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "울산정보산업진흥원",
+      "url": "https://uipa.or.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "기업마당",
+      "url": "http://www.bizinfo.go.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "스마트공장사업관리시스템",
+      "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbanc",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "중소벤처기업부",
+      "url": "https://www.mss.go.kr/site/smba/main.do",
+      "status": "failed",
+      "found": 0,
+      "verified": 0,
+      "note": "로봇 제조혁신 상세 bcIdx=1073236 접근 실패; 목록 미조사"
+    },
+    {
+      "name": "범부처통합연구지원시스템",
+      "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do",
+      "status": "failed",
+      "found": 0,
+      "verified": 0,
+      "note": "상세 ancmId=024937 접근 실패; 목록 미조사"
+    },
+    {
+      "name": "한국생산기술연구원",
+      "url": "https://www.kitech.re.kr/pages/19",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "국가과학기술지식정보서비스",
+      "url": "https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국연구재단",
+      "url": "https://www.nrf.re.kr/page/362?menuNo=362&bizNotGubn=guide",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구디지털혁신진흥원",
+      "url": "https://www.dip.or.kr/home/notice/businessbbs/boardList.ubs?fboardcd=business",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구경북디자인센터",
+      "url": "http://www.dgdc.or.kr/main.jsp",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "코트라",
+      "url": "https://www.kotra.or.kr/index.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "중소기업기술개발",
+      "url": "https://www.smtech.go.kr/front/main/main.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "수출지원관련(고비즈)",
+      "url": "https://gobizkorea.kr/support/programs",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "산업기술 R&D 정보포털",
+      "url": "https://itech.keit.re.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국에너지기술평가원",
+      "url": "https://www.ketep.re.kr/businessAcment/businessAcmentList.do?srch_menu_nix=aIDGohUo",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "K-startup",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국환경산업협회",
+      "url": "https://upcycleus.kr/main/support/support_list.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "첨단정보통신융합산업기술원",
+      "url": "https://iact.or.kr/module/board/board.php?bo_id=notice",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "중소벤처24",
+      "url": "https://www.smes.go.kr/main/sportsBsnsPolicy",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국섬유기계융합연구원",
+      "url": "https://www.kotmi.re.kr/pages/board/list.php?board_sid=36&category_code1=&menu_code=498",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "나라장터",
+      "url": "https://www.g2b.go.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "학교장터",
+      "url": "https://www.s2b.kr/S2BNCustomer/Login.do?type=sp",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "KEPCO 전자조달시스템",
+      "url": "https://srm.kepco.net/index.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "기후환경에너지부",
+      "url": "https://www.mcee.go.kr/home/web/index.do?menuId=10524",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "KGB 전자입찰시스템",
+      "url": "https://www.kg2b.com/user/bid_list/digitbidList",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국전기연구원",
+      "url": "https://www.keri.re.kr/bid/opro/main/emgncLoginForm.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국농어촌공사",
+      "url": "https://www.ekr.or.kr/planweb/board/list.krc?contentUid=402880317cc0644a017cc0c22f2800f0&boardUid=402880317cc0644a017cc463cec202be&contentUid=402880317cc0644a017cc0c22f2800f0&subPath=",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "LH e-BID 전자조달",
+      "url": "https://ebid.lh.or.kr/ebid.et.tp.cmd.BidMasterListCmd.dev",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "K-WATER 조달시스템",
+      "url": "https://ebid.kwater.or.kr/wq/index.do?w2xPath=/ui/index.xml",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "비드프로",
+      "url": "https://www.bidpro.co.kr/prosearch/search_list.asp",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "벤처기업협회",
+      "url": "https://www.venture.or.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국에너지기술평가원",
+      "url": "https://ketep.re.kr/businessAcment?menuId=MENU002080200000000",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국에너지공단",
+      "url": "https://www.energy.or.kr/front/main/main.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "신재생에너지코리아",
+      "url": "https://www.renewableenergy.or.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구경북경제자유구역청",
+      "url": "https://www.dgfez.go.kr/main.htm",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한전",
+      "url": "http://home.kepco.co.kr/kepco/CO/A/A/COAAPP002/main.do?menuCd=FN040107",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "가스공사",
+      "url": "https://www.kogas.or.kr:9450/portal/selectBbsNttList.do?key=2034&searchBbsNo=&bbsNo=238&searchCtgry=&pageUnit=10&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=2",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "대구상공회의소",
+      "url": "http://www.dcci.or.kr/content.html?md=0028",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "수출역량강화사업",
+      "url": "https://www.exportcenter.go.kr/main.jsp",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국디자인진흥원",
+      "url": "http://kidp.or.kr/?menuno=773",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국산업기술진흥원(KIAT)",
+      "url": "https://www.kiat.or.kr/front/user/main.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "연구개발특구진흥재단",
+      "url": "https://www.innopolis.or.kr/newBusiness?menuId=MENU01028",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국산업단지공단(KICOX)",
+      "url": "https://kicox.or.kr/boardList/1016",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국산업기술진흥협회(KOITA)",
+      "url": "https://www.koita.or.kr/board/commBoardNotice003List.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국환경산업기술원(KEITI)",
+      "url": "https://keiti.re.kr/site/keiti/ex/board/List.do?cbIdx=277",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국환경공단",
+      "url": "https://www.keco.or.kr/web/index.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국에너지공단 재생에너지센터",
+      "url": "https://www.knrec.or.kr/biz/main/main.do",
+      "status": "failed",
+      "found": 0,
+      "verified": 0,
+      "note": "사전공고 상세 no=7343 접근 실패; 홈페이지 미조사"
+    },
+    {
+      "name": "한국산업기술시험원(KTL)",
+      "url": "https://www.ktl.re.kr/main.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국화학융합시험연구원(KTR)",
+      "url": "https://www.ktr.or.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국기계전기전자시험연구원(KTC)",
+      "url": "https://www.ktc.re.kr/web_united/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "한국테크노파크진흥회 전국 사업공고",
+      "url": "https://www.technopark.or.kr/www/linkBoard/list.do?mid=1012&type=P",
+      "status": "partial",
+      "found": 0,
+      "verified": 0,
+      "note": "목록 1페이지 10개 게시물은 2026-08 자료; 최신성 미확인"
+    },
+    {
+      "name": "충북테크노파크",
+      "url": "https://www.cbtp.or.kr/bbs/list.do?key=2608180019",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "경남테크노파크",
+      "url": "https://www.gntp.or.kr/mainPage",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "부산테크노파크",
+      "url": "https://www.btp.or.kr/kor/CMS/Board/Board.do?mCode=MN013",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "인천테크노파크",
+      "url": "https://itp.or.kr/",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "중소기업기술마켓",
+      "url": "https://www.techmarket.kr/main.do",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "정보통신산업진흥원(NIPA)",
+      "url": "https://www.nipa.kr/home/2-2?curPage=1&tab=3",
+      "status": "unsearched",
+      "found": 0,
+      "verified": 0,
+      "note": "이번 실행 미조사"
+    },
+    {
+      "name": "기업마당",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do",
+      "status": "partial",
+      "found": 0,
+      "verified": 0,
+      "note": "목록 1페이지 15개 게시물은 2026-08 자료로 최신성 미확인; 12월 상세 1건 접근 실패"
+    }
+  ],
+  "candidates": [
+    {
+      "title": "2027년도 로봇활용 제조혁신 지원사업 공고",
+      "agency": "한국로봇산업진흥원",
+      "source": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073236&cbIdx=310",
+      "note": "2026-12-18 이전 조사 후보; 이번 공식 상세 및 기업마당 상세 접근 실패. 제목·접수일·금액·첨부 재검증 필요."
+    },
+    {
+      "title": "2027년 재생에너지 보급사업 참여기업 모집 사전 공고",
+      "agency": "한국에너지공단 재생에너지센터",
+      "source": "https://www.knrec.or.kr/biz/pds/businoti/view.do?no=7343",
+      "note": "2026-12-18 이전 조사 후보; 이번 상세 접근 실패. 본공고·접수일·자격·첨부 미확인."
+    },
+    {
+      "title": "2027년 한-스페인 에너지국제공동연구사업 신규지원대상 연구개발과제 공고",
+      "agency": "한국에너지기술평가원",
+      "source": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024937",
+      "note": "2026-12-18 이전 조사 후보; 이번 상세 접근 실패. 접수기간·지원금·자격·첨부 재검증 필요."
+    }
+  ]
 }
