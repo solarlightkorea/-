@@ -1,55 +1,55 @@
 {
-  "schema": "solarlight.notice-update.v1",
-  "surveyedAt": "2026-12-17T15:30:00+09:00",
-  "notices": [
-    {
-      "id": "v28-process",
-      "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
-      "agency": "한국생산기술연구원",
-      "issuer": "중소벤처기업부",
-      "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359",
-      "identifier": "중소벤처기업부 제2026-677호",
-      "type": "사업화",
-      "region": "전국",
-      "publishedDate": "2026-12-14",
-      "startDate": "2026-12-14",
-      "deadline": "2027-01-21",
-      "deadlineKind": "date",
-      "amount": "과제당 최대 9,500만원 (총사업비 50% 이내)",
-      "target": "국내 제조기업 및 공급기업 컨소시엄",
-      "description": "중소 제조기업 생산설비 디지털화, 제조데이터 확보를 위한 자동화 설비 신설·고도화(H/W) 지원.",
-      "elig": "국내 중소 제조기업과 공정효율화·자동화 솔루션 공급기업 컨소시엄.",
-      "applicationMethod": "온라인 접수: 스마트공장 사업관리시스템",
-      "applicationUrl": "https://www.smart-factory.kr/",
-      "contact": "국가뿌리산업진흥센터 02-2183-1624, 1625",
-      "attachments": [
+    "schema": "solarlight.notice-update.v1",
+    "surveyedAt": "2026-12-17T15:30:00+09:00",
+    "notices": [
         {
-          "name": "공정자동화 구축 지원사업 수정 공고.hwpx",
-          "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073326&cbIdx=310&streFileNm=23905654-faff-4ada-ad23-ac6d1c2573aa.hwpx"
-        },
-        {
-          "name": "공정자동화 구축 지원사업 수정 공고.pdf",
-          "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073326&cbIdx=310&streFileNm=c975c42d-c66d-4e53-a7a2-7558b8897edd.pdf"
+            "id": "v28-process",
+            "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
+            "agency": "한국생산기술연구원",
+            "issuer": "중소벤처기업부",
+            "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359",
+            "identifier": "중소벤처기업부 제2026-677호",
+            "type": "사업화",
+            "region": "전국",
+            "publishedDate": "2026-12-14",
+            "startDate": "2026-12-14",
+            "deadline": "2027-01-21",
+            "deadlineKind": "date",
+            "amount": "과제당 최대 9,500만원 (총사업비 50% 이내)",
+            "target": "국내 제조기업 및 공급기업 컨소시엄",
+            "description": "중소 제조기업 생산설비 디지털화, 제조데이터 확보를 위한 자동화 설비 신설·고도화(H/W) 지원.",
+            "elig": "국내 중소 제조기업과 공정효율화·자동화 솔루션 공급기업 컨소시엄.",
+            "applicationMethod": "온라인 접수: 스마트공장 사업관리시스템",
+            "applicationUrl": "https://www.smart-factory.kr/",
+            "contact": "국가뿌리산업진흥센터 02-2183-1624, 1625",
+            "attachments": [
+                {
+                    "name": "공정자동화 구축 지원사업 수정 공고.hwpx",
+                    "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073326&cbIdx=310&streFileNm=23905654-faff-4ada-ad23-ac6d1c2573aa.hwpx"
+                },
+                {
+                    "name": "공정자동화 구축 지원사업 수정 공고.pdf",
+                    "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073326&cbIdx=310&streFileNm=c975c42d-c66d-4e53-a7a2-7558b8897edd.pdf"
+                }
+            ],
+            "expectedAttachments": 2,
+            "evidenceLinks": [
+                {
+                    "name": "기업마당 공식 상세",
+                    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359"
+                },
+                {
+                    "name": "중소벤처기업부 공식 공고",
+                    "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073326&cbIdx=310"
+                }
+            ],
+            "metadataVerified": true,
+            "snapshotVerified": true,
+            "metadataCheckedAt": "2026-12-17",
+            "verification": "verified",
+            "attachmentVerification": "공식 개별 주소 확인; 원본 수신 미검증"
         }
-      ],
-      "expectedAttachments": 2,
-      "evidenceLinks": [
-        {
-          "name": "기업마당 공식 상세",
-          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359"
-        },
-        {
-          "name": "중소벤처기업부 공식 공고",
-          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073326&cbIdx=310"
-        }
-      ],
-      "metadataVerified": true,
-      "snapshotVerified": true,
-      "metadataCheckedAt": "2026-12-17",
-      "verification": "verified",
-      "attachmentVerification": "공식 개별 주소 확인; 원본 수신 미검증"
-    }
-  ],
-  "coverage": [],
-  "candidates": []
+    ],
+    "coverage": [],
+    "candidates": []
 }
